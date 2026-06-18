@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thuto Malatji | Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <span class="logo-accent">&lt;</span>Thuto.Dev<span class="logo-accent">/&gt;</span>
+      </div>
+      <nav class="nav-bar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#contact" class="cta-nav">Get In Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1>Crafting High-Performance <br><span class="text-gradient">Web Experiences</span></h1>
+        <p>Frontend Developer focusing on clean layouts, semantic code, and functional digital interfaces that drive results.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="container">
+      <h2>About & Technical Stack</h2>
+      <p class="section-subtitle">Building layouts from the ground up with a solid grasp of core web principles.</p>
+      
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>Core Architecture</h3>
+          <p>Semantic HTML5 & Structural Layouts</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Styling & Design</h3>
+          <p>CSS3 layouts utilizing Flexbox and Grid configurations</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Interactivity</h3>
+          <p>Vanilla JavaScript (DOM Manipulation, Objects, and Event Architecture)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <p class="section-subtitle">A showcase of recently built web applications and layouts.</p>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="card-image-placeholder construction-bg">
+            <div class="overlay-icon">🏗️</div>
+          </div>
+          <div class="card-content">
+            <h3>Apex Constructions Landing Page</h3>
+            <p>A corporate landing page featuring integrated smooth-scrolling architecture, a persistent responsive global navigation bar, active modal logic features, and a clean card-based service section layout built with semantic blocks.</p>
+            <div class="tag-container">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS Flexbox</span>
+              <span class="tag">JavaScript DOM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="card-image-placeholder cafe-bg">
+            <div class="overlay-icon">☕</div>
+          </div>
+          <div class="card-content">
+            <h3>Max's Cafe</h3>
+            <p>A vibrant, modern landing page built for a boutique coffee storefront. Engineered with comprehensive typography systems, an asymmetrical interactive CSS layout structure, custom inline vector paths, and specialized fluid cross-device breakpoints.</p>
+            <div class="tag-container">
+              <span class="tag">Responsive UI</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">Media Queries</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section" id="contact">
+    <div class="container contact-container">
+      <h2>Let's Collaborate</h2>
+      <p>Interested in high-performance web spaces or looking to discuss a new landing page interface? Let's connect directly at <a href="mailto:tmalatji929@gmail.com" class="email-link"><strong>tmalatji929@gmail.com</strong></a> or use the form below.</p>
+      
+      <form action= "https://formspree.io/f/xdavrkok" method="POST" id="portfolio-contact-form" class="contact-form">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="_replyto" placeholder="Your Email Address" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Project Details or Message" required></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="New Portfolio Contact Submission!">
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+  
+  
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2026 Thuto Malatji. All rights reserved.</p>
+      <p>Pretoria, South Africa</p>
+    </div>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
